@@ -1,0 +1,6 @@
+*.pyc
+__pycache__/
+web/node_modules/
+web/dist/
+web/public/graph.json
+include.puml
