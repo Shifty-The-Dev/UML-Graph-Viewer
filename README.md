@@ -1,6 +1,6 @@
 # Graph Viewer
 
-An interactive map of a PlantUML class diagram. Pan and zoom the overview, search for types, and open a type to see its fields, methods, and relationships.
+An AI-generated web app that displays an interactive map of a PlantUML class diagram. Pan and zoom the overview, search for types, and open a type to see its fields, methods, and relationships.
 
 ## Prerequisites
 
